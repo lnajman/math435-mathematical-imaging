@@ -49,7 +49,7 @@ Late submission of the group project will not be accepted, as stated in the syll
 
 ## AI Assistance and Attribution
 
-The September 2026 syllabus permits computational tools and AI assistance for the project. LLM use is optional and is not graded in itself. Each student must be able to justify and defend all modeling decisions during the individual oral presentation.
+The approved syllabus permits computational tools and AI assistance for the project. LLM use is optional and is not graded in itself. Each student must be able to justify and defend all modeling decisions during the individual oral presentation.
 
 Students may use an LLM for:
 

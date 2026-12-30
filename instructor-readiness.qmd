@@ -11,7 +11,7 @@ This page is an instructor maintenance aid. It is rendered for convenience, but 
 
 Last live smoke test: July 8, 2026.
 
-Syllabus alignment reviewed against `MATH435_revised_reviewed_Sep2026.docx`, dated September 13, 2026. The earlier smoke-test date above records the broader technical check, not the date of the official syllabus.
+The syllabus page transcribes the approved `MATH435_UCC Nov 2026.pdf`.
 
 | Area | Status | Evidence |
 |---|---|---|
@@ -57,7 +57,7 @@ If a normal weekly deck has more than about 48 slides, first mark slides as opti
 - [ ] Confirm official semester dates, exact meeting days, room, holidays, and university policy language in the syllabus.
 - [ ] Check whether the August 28 to December 18, 2026 calendar gives 32 or 33 scheduled meetings for the assigned class days.
 - [ ] Decide how holidays or missed meetings map onto the fifteen-week roadmap.
-- [x] Reconcile website grading and project policies with the revised September 2026 syllabus.
+- [x] Reconcile website grading and project policies with the approved November 2026 syllabus.
 - [ ] Confirm the Week 8 semester-examination slot and duration, and adjust that week's live teaching time.
 - [ ] Confirm that quiz timing and permitted tools match what will be announced in class.
 - [ ] Open the Week 1 notebook from Colab using a student-like browser session.

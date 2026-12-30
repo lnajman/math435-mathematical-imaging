@@ -61,13 +61,13 @@ python3 scripts/validate_notebooks.py
 
 ## Updating the Syllabus
 
-The syllabus page is generated from the current official Word document. Supply the source explicitly:
+The syllabus page transcribes the approved `MATH435_UCC Nov 2026.pdf`. Preserve the approved text, table entries, footnotes, and links when updating it.
+
+For a Word source, the repository also provides a converter:
 
 ```bash
 python3 scripts/convert_syllabus_docx.py /path/to/current-syllabus.docx
 ```
-
-The converter preserves the document's policy text, tables, and reading links, while turning headings and single-cell policy tables into webpage sections. It does not insert fixed policy wording from an older syllabus. The current source is `MATH435_revised_reviewed_Sep2026.docx` (September 13, 2026).
 
 After importing a revision, reconcile the project page, roadmap, preparation and practice pages, relevant slides, and instructor notes. Then render and audit the site. The separate project rubric retains the instructor's internal assessment breakdown; it must remain compatible with the official syllabus.
 

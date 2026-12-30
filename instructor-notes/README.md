@@ -17,9 +17,9 @@ Each teaching note includes:
 
 The notes are meant to support class flow, not to create additional graded work. The syllabus remains the authority for assessment.
 
-## September 2026 Syllabus
+## Approved November 2026 Syllabus
 
-The revised syllabus dated September 13, 2026 sets quizzes at 15%, the semester examination at 25%, the project at 25%, and the final examination at 35%. The two quizzes remain in Weeks 4 and 12, and the semester examination is in Week 8.
+The approved syllabus sets quizzes at 15%, the semester examination at 25%, the project at 25%, and the final examination at 35%. It lists quizzes in Weeks 4 and 12 and the semester examination in Week 8. Assessment weeks are indicative, subject to timely communication with students and compliance with University regulations.
 
 Assign the project in Week 6, collect a brief ungraded progress draft in Week 8, and provide feedback by Week 9. Final report and code are due in Week 14; individual oral presentations are in Week 15. Topic planning and the progress draft carry no separate grade.
 
